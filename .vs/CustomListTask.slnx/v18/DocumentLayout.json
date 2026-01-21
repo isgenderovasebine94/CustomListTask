@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\CustomListTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F547D677-3EEE-C366-8558-0D3D74FE05E6}|CustomListTask\\CustomListTask.csproj|c:\\users\\user\\desktop\\customlisttask\\customlisttask\\collections\\customlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F547D677-3EEE-C366-8558-0D3D74FE05E6}|CustomListTask\\CustomListTask.csproj|solutionrelative:customlisttask\\collections\\customlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F547D677-3EEE-C366-8558-0D3D74FE05E6}|CustomListTask\\CustomListTask.csproj|c:\\users\\user\\desktop\\customlisttask\\customlisttask\\exceptions\\ageexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F547D677-3EEE-C366-8558-0D3D74FE05E6}|CustomListTask\\CustomListTask.csproj|solutionrelative:customlisttask\\exceptions\\ageexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F547D677-3EEE-C366-8558-0D3D74FE05E6}|CustomListTask\\CustomListTask.csproj|c:\\users\\user\\desktop\\customlisttask\\customlisttask\\models\\human.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F547D677-3EEE-C366-8558-0D3D74FE05E6}|CustomListTask\\CustomListTask.csproj|solutionrelative:customlisttask\\models\\human.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F547D677-3EEE-C366-8558-0D3D74FE05E6}|CustomListTask\\CustomListTask.csproj|c:\\users\\user\\desktop\\customlisttask\\customlisttask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F547D677-3EEE-C366-8558-0D3D74FE05E6}|CustomListTask\\CustomListTask.csproj|solutionrelative:customlisttask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F547D677-3EEE-C366-8558-0D3D74FE05E6}|CustomListTask\\CustomListTask.csproj|c:\\users\\user\\desktop\\customlisttask\\customlisttask\\customlisttask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F547D677-3EEE-C366-8558-0D3D74FE05E6}|CustomListTask\\CustomListTask.csproj|solutionrelative:customlisttask\\customlisttask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomList.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CustomListTask\\CustomListTask\\Collections\\CustomList.cs",
+              "RelativeDocumentMoniker": "CustomListTask\\Collections\\CustomList.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CustomListTask\\CustomListTask\\Collections\\CustomList.cs",
+              "RelativeToolTip": "CustomListTask\\Collections\\CustomList.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAwwFQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T13:16:11.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Human.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CustomListTask\\CustomListTask\\Models\\Human.cs",
+              "RelativeDocumentMoniker": "CustomListTask\\Models\\Human.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CustomListTask\\CustomListTask\\Models\\Human.cs",
+              "RelativeToolTip": "CustomListTask\\Models\\Human.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T13:14:37.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomListTask.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CustomListTask\\CustomListTask\\CustomListTask.csproj",
+              "RelativeDocumentMoniker": "CustomListTask\\CustomListTask.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CustomListTask\\CustomListTask\\CustomListTask.csproj",
+              "RelativeToolTip": "CustomListTask\\CustomListTask.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-21T13:13:43.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AgeException.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CustomListTask\\CustomListTask\\Exceptions\\AgeException.cs",
+              "RelativeDocumentMoniker": "CustomListTask\\Exceptions\\AgeException.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CustomListTask\\CustomListTask\\Exceptions\\AgeException.cs",
+              "RelativeToolTip": "CustomListTask\\Exceptions\\AgeException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T13:13:07.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CustomListTask\\CustomListTask\\Program.cs",
+              "RelativeDocumentMoniker": "CustomListTask\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CustomListTask\\CustomListTask\\Program.cs",
+              "RelativeToolTip": "CustomListTask\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T13:10:18.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
